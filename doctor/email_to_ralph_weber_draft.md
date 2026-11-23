@@ -12,55 +12,46 @@
 
 ## Email draft
 
-### 中文版（供推敲）
+### 中文版
 
-**主题：** 请教一个关于近代中国哲学知识与全球哲学的研究构想
+**主题：** 关于现代中国哲学知识之选择与转化的一个历史问题——与您后比较方法工作的可能关联
 
-Weber 教授您好：
+尊敬的 Weber 教授：
 
-我联系您，是因为读到您关于欧洲中心主义与 post-comparative 方法的讨论后，想到一个具体的历史切入点：近代中国学习哲学的过程，尤其是通常所说的“西学东渐”。这一过程并非只是西方知识单向传入中国；中国的思想者和教育者也在既有传统与新输入的哲学资源之间作出选择，对所学内容加以解释和改造，并在传播和教学中重新安排知识分类与课程结构。
+我写这封信，是因为您关于欧洲中心主义和后比较方法（post-comparative approaches）的讨论促使我提出一个具体的历史问题，并希望将其作为博士研究来推进：现代中国的思想者和教育者在面对西方、印度与儒学传统等不同思想资源时，是如何选择和组织哲学知识的？他们又通过怎样的翻译、解释和教学实践，将这些知识纳入现代中国的知识体系并传授给下一代？
 
-我想追问，这些具体的选择、解释和教学实践如何参与塑造现代中国哲学的面貌？它们能否帮助我们把全球哲学理解为不同传统在具体接触中相互作用、彼此改变的历史过程，而非单向传播？至于当代欧洲学习中国哲学，我不把近代中国经验视为可以直接照搬的范本；我希望借这段历史提出更具体的问题：欧洲的研究者和教育机构如何选择中国哲学文本、理解其历史语境，并将其纳入当代哲学教学与讨论？
+我尤其关注 1905 至 1949 年间，思想者如何引入并重组西方哲学，如何将其与传统经学相结合，以及由此重塑中国的教育体系。我的目标是考察哲学知识跨文化转化的具体机制，并追问这段历史能否为理解全球哲学的形成提供比较视角。
 
-我拥有计算机科学硕士学位，在中国出生并完成教育，自2000年起生活在瑞士。职业生涯主要从事软件工程；2015年至2020年间，我也曾从事生物反馈治疗工作，并出版过《生物反馈技术及应用》。工作之外，我长期对古汉语、中国历史和哲学感兴趣，读过梁漱溟、胡适、冯友兰等人的主要著作。
+我持有计算机科学硕士学位，自2000年起居住在瑞士，长期关注古典中文、中国历史与哲学，并读过梁漱溟、胡适、冯友兰的主要著作。目前我希望以博士研究的正式身份开展这一项目，可以投入一整年时间阅读文献、梳理材料并形成研究设计；我也正在加强思想史方法方面的训练。
 
-我目前正在形成一个初步研究构想，想考察近代中国的思想者和教育机构选择了哪些哲学传统与文本、为何作出这些选择，以及他们如何学习、解释和转化这些知识，再将其组织成课程、教材和知识体系，传授给下一代。可能涉及经学与儒学传统，以及来自欧洲、印度等地的哲学思想和马克思主义哲学；但我并不打算将这些都纳入同一项研究，而希望进一步找到合适的历史范围和具体材料。我的正式训练主要在计算机科学，人文研究方法仍在学习和补足中。
-
-想请教您，您是否认为这一研究方向与您的工作有对话的可能？如果您觉得值得进一步探讨，不知是否方便安排一次简短交流？我也很愿意先发送一页左右的研究构想，供您参考。
+我想请教您，这一方向是否与您当前的工作有交集，以及您是否愿意进行一次简短交流？如有需要，我可以提前寄去一页研究计划。
 
 感谢您拨冗阅读。
 
-此致  
+此致
 敬礼
 
 [姓名]
 
 ---
 
-### 英文版
+### English version
 
-**Subject:** PhD research idea on the selection and teaching of philosophical knowledge in modern China
+**Subject:** A historical inquiry into the selection and transformation of philosophical knowledge in modern China—and its possible relevance to your post-comparative work
 
 Dear Professor Weber,
 
-I was particularly drawn to your reflections on overcoming Eurocentrism and on post-comparative approaches to global philosophy. They prompted me to ask how thinkers and educators in modern China selected, translated, transformed, organised, and taught philosophical knowledge as it crossed intellectual traditions. Studying this history may help complicate accounts of global philosophy as a one-way diffusion from Europe, while also raising questions about how Europe today might learn from Chinese philosophy. I see this as a historical perspective for reflection, not as a ready-made model to transfer.
+I am writing to you because your discussions of Eurocentrism and post-comparative approaches prompted me to consider a concrete historical question, which I hope to pursue as doctoral research: how did modern Chinese thinkers and educators select and organise philosophical knowledge when confronted with intellectual resources from Western and Indian philosophy and the Confucian tradition? Through what practices of translation, interpretation, and teaching did they incorporate this knowledge into modern Chinese intellectual systems and transmit it to the next generation?
 
-I hold an MSc in Computer Science, was born and educated in China, and have lived in Switzerland since 2000. I have worked mainly as a software engineer and, from 2015 to 2020, also as a biofeedback therapist. I have published a book on biofeedback technology and its applications (《生物反馈技术及应用》). Alongside my professional work, I have maintained a strong interest in classical Chinese, history, and philosophy, and have read major works by Liang Shuming, Hu Shi, and Feng Youlan.
+I am particularly interested in the period from 1905 to 1949: how Chinese thinkers introduced and reorganised Western philosophy, integrated it with the tradition of classical scholarship, and thereby reshaped China's educational system. My aim is to examine the concrete mechanisms through which philosophical knowledge was transformed across cultural contexts and to consider whether this history may provide a comparative perspective on the formation of global philosophy.
 
-I am developing a project on how thinkers and educational institutions in modern China selected philosophical traditions and texts for study, why they made those choices, and how they translated, interpreted, and reorganised this knowledge for teaching to a new generation. I hope to trace the specific mechanisms and historical conditions of this process, rather than assume that ideas simply moved between civilisations unchanged. My formal training is in computer science rather than the humanities, so I am now exploring what historical research methods and preparation would be needed to develop the project rigorously.
+I hold a master's degree in Computer Science and have lived in Switzerland since 2000. I have a long-standing interest in classical Chinese, Chinese history, and philosophy, and have read major works by Liang Shuming, Hu Shi, and Feng Youlan. I hope to pursue this project formally as doctoral research and can devote a full year to reading the literature, examining relevant materials, and developing a research proposal. I am also strengthening my training in methods of intellectual history.
 
-I am interested not only in the institutional form of modern departments and curricula, but also in the content of what was selected and taught. Possible materials and traditions might include the Confucian classics, European and Indian philosophy, and Marxist philosophy. I would not aim to cover all of these comprehensively; rather, I hope to identify a focused set of texts, people, or educational settings through which to investigate the process.
-
-At this early stage, I would be very grateful to know whether you think this general direction could be relevant to your research and feasible to develop as a doctoral project. If so, might you be open to a brief conversation? I would be happy to send a short project outline in advance.
+Would you consider this research direction relevant to your own work? If you think it might be worth discussing further, would you be available for a brief conversation? I would also be happy to send a one-page research proposal in advance.
 
 Thank you for your time and consideration.
 
-Kind regards,  
+Kind regards,
+
 [Your name]
 
-## 发送前可补充
-
-- 用一两句话说明你的教育经历，以及你目前为历史研究做了哪些准备。
-- 若已确定研究时段与核心案例，在第二封邮件或一页摘要中明确说明；先解释1884、1905等分期依据。
-- 可以提及你读过的一篇与本项目直接相关的 Weber 教授作品，并具体说明它如何启发你的问题；只写自己确实读过、能够展开讨论的作品。
-- 署名使用正式姓名，并附上个人主页或简短学术/职业简介（如有）。
