@@ -1,4 +1,10 @@
 {
     "dictation.experimental.llmCleanupModel": "copilot-utility-small",
-    "dictation.model": "mai"
+    "dictation.model": "mai",
+    "editor.fontSize": 18,
+    "markdown.preview.fontSize": 34,
+    "markdown.preview.lineHeight": 48,
+    "window.zoomLevel": 2,
+    "chat.editor.fontSize": 18,
+    "terminal.integrated.fontSize": 18
 }

@@ -11,6 +11,8 @@ Sprachkurse
 Stundenbasis üblich
 Dein Deutsch/Englisch + China-Hintergrund ist interessant
 
+-> 24.11.2026, no vacancy now, keep in system
+
 ## 2. Klubschule Migros
 
 Die grösste Weiterbildungsinstitution der Schweiz bietet zahlreiche Sprachkurse an und arbeitet mit vielen externen Kursleitern.
@@ -93,6 +95,8 @@ Website: Flying Teachers
 
 Warum zuerst? Sie arbeiten viel mit freiberuflichen und externen Sprachtrainern.
 
+-> 29.11.2026, anmeldet für Fremdsprachenlehrpersonen für Präsenz- & Onlineunterricht bundesweit.
+
 ## 2. Academia Languages ⭐⭐⭐⭐⭐
 
 Großer Sprachschulanbieter mit vielen Standorten.
@@ -103,6 +107,8 @@ E-Mail: info.basel@academia-group.ch
 Website: Academia Languages Basel
 
 Warum? Sehr professionell, viele Sprachkurse für Erwachsene.
+
+-> 23.11, no open position for the moment, keep application in system
 
 ## 3. inlingua Basel ⭐⭐⭐⭐
 Dufourstrasse 50, 4052 Basel
@@ -124,6 +130,8 @@ Website: Berlitz Schweiz
 
 Warum? Viele Firmenkunden. Dein IT- und Business-Hintergrund ist hier besonders wertvoll.
 
+->
+
 ## 5. Klubschule Migros ⭐⭐⭐
 E-Mail: kundenservice-center@klubschule.ch
 Firmenkurse: firmen@miduca.ch
@@ -131,6 +139,7 @@ Tel.: +41 58 568 77 60 (Firmenkurse)
 Website: Klubschule Migros
 
 Warum? Sehr viele Sprachkurse, aber meist etwas formeller und langsamer im Auswahlprozess.
+-> moment keine stelle, die Bewerbung nach Portal hochgeladen
 
 Meine Prioritätenliste für diese Woche
 Flying Teachers
@@ -144,3 +153,4 @@ Ich würde heute nicht fünf verschiedene E-Mails schreiben.
 Eine gute E-Mail + CV + Zertifikat und dann innerhalb von 30 Minuten an alle fünf versenden.
 
 Das Wichtigste ist jetzt, den ersten Fuß in die Tür zu bekommen. Deine Kombination aus Muttersprache Chinesisch + Deutsch + Englisch + 26 Jahre Schweiz + internationales Berufsleben ist tatsächlich ungewöhnlich stark für Sprachschulen.
+
