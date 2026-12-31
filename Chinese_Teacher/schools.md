@@ -24,6 +24,8 @@ Erwachsene
 Abendkurse
 Kursleiter statt Festanstellung
 
+-> zurück, no position
+
 ## 3. Flying Teachers
 
 Sehr flexibles Modell mit Sprachkursen für Firmen, Privatpersonen und Bildungsinstitutionen. In Stellenausschreibungen suchen sie regelmässig Sprachtrainer auf Stundenbasis.
@@ -34,6 +36,8 @@ Firmenkurse
 Privatunterricht
 Interkultureller Hintergrund ein Plus
 Schweizweite Einsätze und Online-Unterricht
+
+-> angemeldet.
 
 ## 4. Berlitz Schweiz
 
